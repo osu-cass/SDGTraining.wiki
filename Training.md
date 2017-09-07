@@ -53,6 +53,14 @@ TODO
 ### Materials
 * [AWS ECS](https://osu-cass.github.io/aws-deploy-docs/doc.html)
 
+## iOS/Swift
+
+### Materials
+* [Introduction to Swift](https://developer.apple.com/library/content/documentation/Swift/Conceptual/Swift_Programming_Language/GuidedTour.html)
+
+### Exercises
+* [iOS Training](https://github.com/osu-cass/iOSTraining#to-do-list-app)
+
 ## Travis CI
 
 ### Materials
