@@ -17,7 +17,8 @@
 TODO: ADD
 
 ### Exercises
-* [ASP.NET](https://github.com/osu-cass/SDGTraining)
+* [ASP.NET Movie DB](http://www.asp.net/mvc/overview/getting-started/introduction/getting-started) 
+* [ASP.NET People Pro](https://github.com/osu-cass/SDGTraining)
 * [Dotnet Core](https://github.com/osu-cass/DotNetCoreTraining)
 
 ## Javascript
