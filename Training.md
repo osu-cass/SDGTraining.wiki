@@ -14,6 +14,7 @@
 ## C#/Dotnet
 
 ### Materials
+* [Entity Framework Core](https://docs.microsoft.com/en-us/ef/core/get-started/aspnetcore/new-db)
 TODO: ADD
 
 ### Exercises
@@ -45,13 +46,17 @@ TODO: ADD
 ### Materials
 TODO
 ### Exercises
-TODO
+* [Docker dotnet core](https://github.com/osu-cass/DotNetCoreTraining/wiki/Integrating-Docker)
 
 ## AWS 
 
 ### Materials
 * [AWS ECS](https://osu-cass.github.io/aws-deploy-docs/doc.html)
 
+## Travis CI
+
+### Materials
+TODO: ADD
 
 
 
