@@ -1,0 +1,57 @@
+# Training for new and old junior devs
+
+## Source Control
+
+### Materials
+* [What is source control?](http://slides.com/justinc/deck#/)
+* [Learn You a Git](http://slides.com/justinc/learn-you-a-git#/)
+* What is tfs? TODO:
+
+### Exercises
+* [Git Practice]https://github.com/osu-cass/GitTraining
+* TODO: TFS
+
+## C#/Dotnet
+
+### Materials
+TODO: ADD
+
+### Exercises
+* [ASP.NET](https://github.com/osu-cass/SDGTraining)
+* [Dotnet Core](https://github.com/osu-cass/DotNetCoreTraining)
+
+## Javascript
+
+### Materials
+* [JS Basics](https://github.com/osu-cass/JavaScriptTraining)
+* TODO: Add async programming
+
+### Exercises
+* [JS Basics](https://github.com/osu-cass/JavaScriptTraining)
+
+## TypeScript and React
+
+### Materials
+* [TS handbook](https://www.typescriptlang.org/docs/handbook/basic-types.html)
+* [TS Deep Dive](https://basarat.gitbooks.io/typescript/)
+* [What is React](https://facebook.github.io/react/tutorial/tutorial.html#what-is-react)
+
+### Exercises
+* [TS React](https://github.com/osu-cass/TypescriptReactTraining)
+
+## Docker
+
+### Materials
+TODO
+### Exercises
+TODO
+
+## AWS 
+
+### Materials
+* [AWS ECS](https://osu-cass.github.io/aws-deploy-docs/doc.html)
+
+
+
+
+
