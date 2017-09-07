@@ -57,6 +57,7 @@ TODO
 
 ### Materials
 * [Introduction to Swift](https://developer.apple.com/library/content/documentation/Swift/Conceptual/Swift_Programming_Language/GuidedTour.html)
+* [Unit testing](https://x-team.com/blog/how-to-get-started-with-ios-unit-tests-in-swift) (not covered in exercise)
 
 ### Exercises
 * [iOS Training](https://github.com/osu-cass/iOSTraining#to-do-list-app)
